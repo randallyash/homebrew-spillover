@@ -1,25 +1,25 @@
 class Spill < Formula
   desc "Agentic AI TUI that spills over across local and hosted models when a tier stalls"
   homepage "https://github.com/randallyash/spillover"
-  version "0.4.0"
+  version "0.5.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/randallyash/spillover/releases/download/v0.4.0/spill-aarch64-apple-darwin.tar.xz"
-      sha256 "39151f8cd818dd3b4079a4c2569d5a641cf1b5d6d274816008bca61b20829f82"
+      url "https://github.com/randallyash/spillover/releases/download/v0.5.0/spill-aarch64-apple-darwin.tar.xz"
+      sha256 "6667cc4b65bf59f53e9f01e7764154ee94ceb50df93fe5e8355e7ab2f09f77df"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/randallyash/spillover/releases/download/v0.4.0/spill-x86_64-apple-darwin.tar.xz"
-      sha256 "f241213117bea460893d9235f8929f54a90dc888d3cd30cb9398ca86cf50c467"
+      url "https://github.com/randallyash/spillover/releases/download/v0.5.0/spill-x86_64-apple-darwin.tar.xz"
+      sha256 "65bee6865065cad553a6e52d97d5889b1efbfa3fab24f563ca3d4c74f2422c02"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/randallyash/spillover/releases/download/v0.4.0/spill-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "3640b66e3e3789f3aa747e5e0d4d5f4a0f4c725fc9b59e818a430093777be30a"
+      url "https://github.com/randallyash/spillover/releases/download/v0.5.0/spill-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "ed732ed9c55b4ae00a7d9bf68fbbfeb91eed955c19a7b731e742f3e05527a517"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/randallyash/spillover/releases/download/v0.4.0/spill-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "e836adcea383d5ea59bfe347c0afc7189f02bbde99a7fc42f1e6144dd332beab"
+      url "https://github.com/randallyash/spillover/releases/download/v0.5.0/spill-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "6559fcc25dd363ea855ece16a8fbe421dd6b0e5add1ab4fd148ee3fd338ff8a5"
     end
   end
   license "MIT"
